@@ -1,7 +1,8 @@
 # OR2J3-project
 
 This github repository contains codes for simulated fluctuation parameter calculation and data for the manuscript:
->paper name
+>Evolution-guided sequence redesign reveals receptor-specific odorant recognition by human OR2J3 (Under Review)
+
 
 ## Overview
 

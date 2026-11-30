@@ -4,7 +4,7 @@ This folder contains surface expression measurements and sRMSD/sRMSF analyses fo
 
 ## Surface expression
 
-The raw measurements are triplicates. Summary statistics and analysis files are also provided.
+The raw measurements are at least triplicates. Summary statistics and analysis files are also provided.
 
 | File | Description |
 |---|---|

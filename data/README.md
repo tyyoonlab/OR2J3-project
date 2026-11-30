@@ -96,7 +96,7 @@ Folder containing information for ProteinMPNN scores of engineered OR2J3 constru
 ```MPNNv*scores_42seed.csv``` : .csv files containing scores for engineered OR2J3 sequences from default MPNN model<br>
 ```sRMSDsRMSF_engineeredonly_ProteinMPNNscorediff.xlsx``` : Compiled excel file for |MSA|=8 TM1/2 sRMSD, sRMSF and ProteinMPNN score differences<br><br>
 
-****ProteinMPNN_scores****<br>
+****Compare_MSAs****<br>
 Folder containing code and results for analyzing the composition of MSA.<br><br>
 `mouse_OR2.zip` : Compressed directory containing MSAs for the mouse Or2 receptors.<br>
 `OR2J3_vers.zip` : Compressed directory contanining MSAs for the original OR2J3 and engineered OR2J3 variants.<br> 

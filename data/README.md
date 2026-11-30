@@ -98,8 +98,7 @@ Folder containing information for ProteinMPNN scores of engineered OR2J3 constru
 
 ****ProteinMPNN_scores****<br>
 Folder containing code and results for analyzing the composition of MSA.<br><br>
-`mouse_OR2` : Directory containing MSAs for the mouse Or2 receptors.<br>
-`OR2J3_vers` : Directory contanining MSAs for the original OR2J3 and engineered OR2J3 variants.<br> 
+`mouse_OR2.zip` : Compressed directory containing MSAs for the mouse Or2 receptors.<br>
+`OR2J3_vers.zip` : Compressed directory contanining MSAs for the original OR2J3 and engineered OR2J3 variants.<br> 
 `*_dssp_assign.json` : JSON files containing TM helix location information for mouse Or2 receptors and OR2J3 sequences.<br>
 `get_jaccard_filteredMSA.ipynb` : Jupyter notebook file for calculating jaccard similarities for every pair of MSAs. Jaccard similarities are calculated between the sets of aligned sequences in each MSA.
-`Get_num_aligned_filt.ipynb` : Jupyter notebook file for calculating the number of aligned sequences in MSA and get a histogram of it.

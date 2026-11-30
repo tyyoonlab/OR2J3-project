@@ -36,7 +36,7 @@ In addition, we will define ```NAME``` as the main foldername for your run.<br>
 1. When the definition for input .a3m files, save path and the subject name is complete,<br>
 run ```./step1_colabfold_seed5recyc6.sh``` in the ColabFold environment to run the ColabFold on Full MSA.<br>
 Since the output is in .zip format for faster speed,<br>
-run ```step1_unzip_and_rm_r6ss5.sh``` to unzip the results (Ignore the error message).<br>
+run ```step1_unzip_and_rm_r6ss5.sh``` to unzip the results.<br>
 2. To extract the rank 1 result, run DSSP, and make it into PPM input, run 
     ```bash
     ./step2_getrank1.sh

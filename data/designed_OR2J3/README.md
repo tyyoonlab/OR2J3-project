@@ -9,7 +9,7 @@ This folder contains data and analysis files for ProteinMPNN-designed OR2J3 vari
 | ProteinMPNN inputs | Input structures, design conditions, and scripts |
 | Sequence properties | Sequence identity, TM1/TM2 sequences, insertion energies |
 | Surface expression | Expression measurements and statistical comparisons, correlation with SFM values calculated |
-| ProteinMPNN scores | Scores for engineered and original OR2J3 sequences |
+| ProteinMPNN scores | Scores for engineered and original OR2J3 sequences, correlation with surface expression level |
 | MSA composition | MSA composition and similarity analyses |
 
 ## ProteinMPNN inputs

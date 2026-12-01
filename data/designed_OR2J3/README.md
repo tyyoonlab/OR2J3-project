@@ -6,9 +6,9 @@ This folder contains data and analysis files for ProteinMPNN-designed OR2J3 vari
 
 | Section | What it contains |
 |---|---|
-| Surface expression | Expression measurements and statistical comparisons |
 | ProteinMPNN inputs | Input structures, design conditions, and scripts |
-| Sequence properties | Sequence identity, TM1/TM2 sequences, insertion energies, and SFM metrics calculated |
+| Sequence properties | Sequence identity, TM1/TM2 sequences, insertion energies |
+| Surface expression | Expression measurements and statistical comparisons, correlation with SFM values calculated |
 | ProteinMPNN scores | Scores for engineered and original OR2J3 sequences |
 | MSA composition | MSA composition and similarity analyses |
 
@@ -46,14 +46,18 @@ This folder contains data and analysis files for ProteinMPNN-designed OR2J3 vari
 - `Engineered_sequences_properties/*_ppm_assign.json` : JSON file containing PPM-predicted embedded regions for engineered OR2J3 (OR2J3_engineered), human OR2 (human_OR2_HORDE), and class A GPCR with reported structures (GPCRdb_classA).
 - `Engineered_sequences_properties/fetch_ppm_TMseqs.ipynb` : Jupyter Notebook file for fetching TM1 and TM2 helix strings from JSON and FASTA files.
 - `Engineered_sequences_properties/*_seqs_*.xlsx` : TM1 and TM2 sequences for given group of OR and GPCRs.
-- `Engineered_sequences_properties/TM1TM2_insertion_energies.xlsx`: Predicted insertion energies for TM1 and TM2 (Extended Data Figure 4D-E).<br><br>
+- `Engineered_sequences_properties/TM1TM2_insertion_energies.xlsx`: Predicted insertion energies for TM1 and TM2 (Extended Data Figure 4D-E).
 
 ## Surface expression
 
-- `Surface_expression_lvl_with_controls_OR2J3_engineered.R`: Generates the bar plot with raw FACS datapoints.
-- `Engineered_sequences_properties/Surface expression level_engineeredonly.xlsx`: Mean and standard deviation summary.
+- `Surface_expression_lvl_with_controls_OR2J3_engineered.R`: Generates the bar plot with raw FACS data points (Extended Data Figure 4F).
+- `Engineered_sequences_properties/Surface expression level_engineeredonly.xlsx`: Mean and standard deviation summary (Figure 4E).
 - `Engineered_sequences_properties/Surface_expression_OR2J3_variants_Dunnett.ipynb`: Compares engineered variants with the negative control.
-- `Engineered_sequences_properties/Dunnett_result_comparedtoOriginalOR2J3.xlsx`: Dunnett test results.
+- `Engineered_sequences_properties/Dunnett_result_comparedtoOriginalOR2J3.xlsx`: Dunnett test results.<br><br>
+
+- `Engineered_sequences_properties/sRMSDsRMSF_depth8_TM12.xlsx` : TM1/2 SFM values for engineered OR2J3 constructs at |MSA| = 8 (Figure 4C-D).
+- `Engineered_sequences_properties/get_correlation_expr.ipynb` : Jupyter Notebook for calculating Spearman correlation coefficient between SFM values and surface expression levels.
+- `Engineered_sequences_properties/logmean_*_total.svg` : scatter plot files as result.
 
 ## ProteinMPNN scores
 

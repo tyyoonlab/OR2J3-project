@@ -22,22 +22,24 @@ This folder contains data and analysis files for ProteinMPNN-designed OR2J3 vari
 | Number label | Condition |
 |---|---|
 | `34` | OR2J3(Apo)+default MPNN model |
-| `35` | OR2J3/G<sub>olf<\sub>+default MPNN model |
-| `36` | OR2J3/Gs+default MPNN model |
+| `35` | OR2J3/G<sub>olf</sub>+default MPNN model |
+| `36` | OR2J3/G<sub>s</sub>+default MPNN model |
 | `40` | OR2J3(Apo)+membrane MPNN model |
-| `41` | OR2J3/Golf+membrane MPNN model |
-| `42` | OR2J3/Gs+membrane MPNN model |
+| `41` | OR2J3/G<sub>olf</sub>+membrane MPNN model |
+| `42` | OR2J3/G<sub>s</sub>+membrane MPNN model |
 
 ## Sequence properties
 
 - `Engineered_sequences_properties/MPNN_sequences_OR2J3.fasta` : FASTA file for engineered OR2J3 sequences.
 - `Engineered_sequences_properties/Logo_*.svg` : Generated sequence logo for each design condition.
 
+
 - `Engineered_sequences_properties/Sequence_identity_calc/`: Sequence alignments and identity calculations.
     - `OR2J3_species_mafft_linsi.fasta` : Aligned FASTA file for OR2J3 sequences in various organisms.
     - `OR2J3_species_align_truncTMH1_TMH2.fasta` : Truncated FASTA file for TM1/TM2 region only.
     - `Calculate_identity_OR2J3s.ipynb` : Jupyter Notebook for calculating identities for OR2J3 sequences.
     - `Calculate_identity_MPNNseqs.ipynb` : Jupyter Notebook for calculating identities between original and engineered sequences.
+
 
 - `Engineered_sequences_properties/human_OR2_HORDE.fasta` : FASTA file for human OR2 sequences (control group)
 - `Engineered_sequences_properties/GPCRdb_classA.fasta` : FASTA file for class A GPCR with reported structure (control group)

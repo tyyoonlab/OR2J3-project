@@ -56,18 +56,31 @@ This folder contains data and analysis files for ProteinMPNN-designed OR2J3 vari
 - `Engineered_sequences_properties/Dunnett_result_comparedtoOriginalOR2J3.xlsx`: Dunnett test results.<br><br>
 
 - `Engineered_sequences_properties/sRMSDsRMSF_depth8_TM12.xlsx` : TM1/2 SFM values for engineered OR2J3 constructs at |MSA| = 8 (Figure 4C-D).
-- `Engineered_sequences_properties/get_correlation_expr.ipynb` : Jupyter Notebook for calculating Spearman correlation coefficient between SFM values and surface expression levels.
+- `Engineered_sequences_properties/get_correlation_expr.ipynb` : Jupyter Notebook for calculating Spearman correlation coefficient between SFM values and surface expression levels (Extended Data Figure 4G,H).
 - `Engineered_sequences_properties/logmean_*_total.svg` : scatter plot files as result.
 
 ## ProteinMPNN scores
+- `ProteinMPNN_scores/score_ProteinMPNN_check.ipynb` : Colab session file for running ColabDesign ProteinMPNN score function.
+- `ProteinMPNN_scores/MPNNv*_scores_42seed.csv`: Scores from the default ProteinMPNN model.<br><br>
 
-- `ProteinMPNN_scores/Membrane_MPNN/`: Scoring scripts and results for membrane ProteinMPNN.
-- `ProteinMPNN_scores/MPNNv*_scores_42seed.csv`: Scores from the default ProteinMPNN model.
-- `ProteinMPNN_scores/sRMSDsRMSF_engineeredonly_ProteinMPNNscorediff.xlsx`: Compiled sRMSD/sRMSF and score-difference results.
+- `ProteinMPNN_scores/Membrane_MPNN/`: Scoring scripts, script inputs and results for membrane ProteinMPNN (In LigandMPNN environment).
+   - `ProteinMPNN_scores/Membrane_MPNN/MPNN_v*_score.sh` : Scoring scripts for engineered sequences for membrane ProteinMPNN model.
+   - `ProteinMPNN_scores/Membrane_MPNN/MPNN_v*_score_original.sh` : Scoring scripts for original for membrane ProteinMPNN model.
+   - `ProteinMPNN_scores/Membrane_MPNN/generate_mutated_pdbs.ipynb` :Jupyter Notebook file for generating re-labeled PDB input files and JSON path files for engineered sequences.
+   - `ProteinMPNN_scores/Membrane_MPNN/*_scorepdb.zip' : Compressed file containing re-labeled PDB files for each condition label.
+   - `ProteinMPNN_scores/Membrane_MPNN/*_paths.json' : JSON file paths for PDB files for each condition label. Check for path types for the operating system.
+   - `ProteinMPNN_scores/Membrane_MPNN/get_colabdesign_like_score.ipynb` : Jupyter Notebook file for generating score metric similar to that of score function of ColabDesign ProteinMPNN.
+   - `ProteinMPNN_scores/Membrane_MPNN/OR2J3_MPNNv*_scores.zip` : Compressed file containing .pt raw file after LigandMPNN score.py run, for engineered OR2J3 sequences.
+   - `ProteinMPNN_scores/Membrane_MPNN/OR2J3_MPNNv*_score_original` : Folder containing .pt raw file for original sequence inputs.
+   - `ProteinMPNN_scores/Membrane_MPNN/v*_engineered.csv` : CSV file containing scores for engineered OR2J3 constructs.
+   - `ProteinMPNN_scores/Membrane_MPNN/v*_original.csv` : CSV file containing scores for original OR2J3.<br><br>
+
+- `ProteinMPNN_scores/sRMSDsRMSF_engineeredonly_ProteinMPNNscorediff.xlsx`: Compiled sRMSD/sRMSF and score-difference results (Extended Data Figure 4J).
+- `ProteinMPNN_scores/get_correlation_expr_withProteinMPNNscorediff.ipynb` : Jupyter Notebook file for getting correlation results and plots between ProteinMPNN score difference and surface expression results (Extended Data Figure 4K).
 
 ## MSA composition
 
 - `mouse_OR2/`: MSAs for mouse OR2 receptors.
 - `OR2J3_vers/`: MSAs for original and engineered OR2J3 variants.
 - `get_jaccard_filteredMSA.ipynb`: Calculates pairwise Jaccard similarity between MSAs.
-- `Get_num_aligned_filt.ipynb`: Counts aligned sequences and generates a histogram.
+- `Get_num_aligned_filt.ipynb`: Counts aligned sequences and generates a histogram (Extended Data Figure 4I).

@@ -31,20 +31,22 @@ This folder contains data and analysis files for ProteinMPNN-designed OR2J3 vari
 ## Sequence properties
 
 - `Engineered_sequences_properties/MPNN_sequences_OR2J3.fasta` : FASTA file for engineered OR2J3 sequences.
-- `Engineered_sequences_properties/Logo_*.svg` : Generated sequence logo for each design condition.<br><br>
+- `Engineered_sequences_properties/Logo_*.svg` : Generated sequence logos for every design condition.<br><br>
 
 
 - `Engineered_sequences_properties/Sequence_identity_calc/`: Sequence alignments and identity calculations.
     - `OR2J3_species_mafft_linsi.fasta` : Aligned FASTA file for OR2J3 sequences in various organisms.
     - `OR2J3_species_align_truncTMH1_TMH2.fasta` : Truncated FASTA file for TM1/TM2 region only.
     - `Calculate_identity_OR2J3s.ipynb` : Jupyter Notebook for calculating identities for OR2J3 sequences.
-    - `Calculate_identity_MPNNseqs.ipynb` : Jupyter Notebook for calculating identities between original and engineered sequences.
+    - `Calculate_identity_MPNNseqs.ipynb` : Jupyter Notebook for calculating identities between original and engineered sequences.<br><br>
 
 
 - `Engineered_sequences_properties/human_OR2_HORDE.fasta` : FASTA file for human OR2 sequences (control group)
 - `Engineered_sequences_properties/GPCRdb_classA.fasta` : FASTA file for class A GPCR with reported structure (control group)
 - `Engineered_sequences_properties/*_ppm_assign.json` : JSON file containing PPM-predicted embedded regions for engineered OR2J3 (OR2J3_engineered), human OR2 (human_OR2_HORDE), and class A GPCR with reported structures (GPCRdb_classA).
-- `Engineered_sequences_properties/TM1TM2_insertion_energies.xlsx`: Predicted insertion energies for TM1 and TM2.
+- `Engineered_sequences_properties/fetch_ppm_TMseqs.ipynb` : Jupyter Notebook file for fetching TM1 and TM2 helix strings from JSON and FASTA files.
+- `Engineered_sequences_properties/*_seqs_*.xlsx` : TM1 and TM2 sequences for given group of OR and GPCRs.
+- `Engineered_sequences_properties/TM1TM2_insertion_energies.xlsx`: Predicted insertion energies for TM1 and TM2.<br><br>
 
 ## Surface expression
 

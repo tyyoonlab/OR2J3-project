@@ -12,6 +12,13 @@ This folder contains data and analysis files for ProteinMPNN-designed OR2J3 vari
 | ProteinMPNN scores | Scores for engineered and original OR2J3 sequences |
 | MSA composition | MSA composition and similarity analyses |
 
+## ProteinMPNN inputs
+
+- `ProteinMPNN_inputs/MPNN_input_structures/`: Input PDB structures.
+  - `ProteinMPNN_inputs/MPNN_input_structures/PPM_results(for_membrane_MPNN)/`: PPM server results for setting membrane-embedded residue input.
+- `ProteinMPNN_inputs/MPNN_scripts/`: Scripts for running membrane ProteinMPNN.
+- `ProteinMPNN_inputs/ProteinMPNN_information.csv`: Design conditions.
+
 ## Surface expression
 
 - `Surface_expression_lvl_with_controls_OR2J3_engineered.R`: Generates the bar plot with raw FACS datapoints.
@@ -19,11 +26,6 @@ This folder contains data and analysis files for ProteinMPNN-designed OR2J3 vari
 - `Engineered_sequences_properties/Surface_expression_OR2J3_variants_Dunnett.ipynb`: Compares engineered variants with the negative control.
 - `Engineered_sequences_properties/Dunnett_result_comparedtoOriginalOR2J3.xlsx`: Dunnett test results.
 
-## ProteinMPNN inputs
-
-- `ProteinMPNN_inputs/MPNN_input_structures/`: Input PDB structures.
-- `ProteinMPNN_inputs/MPNN_scripts/`: Scripts for running membrane ProteinMPNN.
-- `ProteinMPNN_inputs/ProteinMPNN_information.csv`: Design conditions.
 
 ## Sequence properties
 

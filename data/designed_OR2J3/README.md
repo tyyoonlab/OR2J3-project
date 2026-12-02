@@ -31,7 +31,7 @@ This folder contains data and analysis files for ProteinMPNN-designed OR2J3 vari
 ## Sequence properties
 
 - `Engineered_sequences_properties/MPNN_sequences_OR2J3.fasta` : FASTA file for engineered OR2J3 sequences.
-- `Engineered_sequences_properties/Logo_*.svg` : Generated sequence logos for every design condition (Figure 2B, Extended Data Figure 3D).<br><br>
+- `Engineered_sequences_properties/Weblogo_generation` : Directory for sequence logos generation by WebLogo3.9.0 and sequence logos (Figure 2B, Extended Data Figure 3D).<br><br>
 
 
 - `Engineered_sequences_properties/Sequence_identity_calc/`: Sequence alignments and identity calculations.

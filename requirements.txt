@@ -1,0 +1,9 @@
+biopython
+gemmi
+matplotlib
+numpy
+pandas
+scipy
+seaborn
+torch
+weblogo

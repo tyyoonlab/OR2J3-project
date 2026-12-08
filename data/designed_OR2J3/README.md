@@ -17,12 +17,12 @@ This folder contains data and analysis files for ProteinMPNN-designed OR2J3 vari
 - `ProteinMPNN_inputs/MPNN_input_structures/`: Input PDB structures.
   - `ProteinMPNN_inputs/MPNN_input_structures/PPM_results(for_membrane_MPNN)/`: PPM server results for setting membrane-embedded residue input.
 - `ProteinMPNN_inputs/MPNN_scripts/`: Scripts for running membrane ProteinMPNN.
-- `ProteinMPNN_inputs/ProteinMPNN_information.csv`: Design conditions. (*35.16 is eeOR2J3.)
+- `ProteinMPNN_inputs/ProteinMPNN_information.csv`: Design conditions. 
   
 | Number label | Condition |
 |---|---|
 | `34` | OR2J3(Apo)+default MPNN model |
-| `35` | OR2J3/G<sub>olf</sub>+default MPNN model |
+| `35` | OR2J3/G<sub>olf</sub>+default MPNN model (*35.16 is eeOR2J3.) |
 | `36` | OR2J3/G<sub>s</sub>+default MPNN model |
 | `40` | OR2J3(Apo)+membrane MPNN model |
 | `41` | OR2J3/G<sub>olf</sub>+membrane MPNN model |
